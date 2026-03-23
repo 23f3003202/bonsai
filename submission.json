@@ -1,0 +1,6 @@
+{
+  "prompt": "A fragile bonsai tree in a sunlit room, overgrown with every branch unnaturally twisted to capture every leaf and tiny insect, exaggerated fragile structure, hyper-detailed textures, cinematic lighting, physically plausible, no diagrams, no text, no floating labels",
+  "model": "Midjourney v6.1",
+  "concept": "overfitting",
+  "metaphor": "Every branch exaggerated to fit every detail, fragile bonsai representing a model fitting noise as well as signal"
+}
